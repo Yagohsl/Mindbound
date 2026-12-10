@@ -66,15 +66,15 @@ var is_applying_aura: bool = false
 # --- MÉTODOS NATIVOS E VIRTUAIS ---
 func _setup_dialogues() -> void:
 	dialogos_inicio = [
-		{"icone": player_icon, "texto": "É aquele mesmo peso no peito... Não é dor, é um nada tão profundo que parece engolir qualquer cor ao meu redor."},
-		{"icone": boss_icon, "texto": "Aceite o cinza. Tentar resistir só gasta a energia que você já não tem. Não há nada lá fora que valha o esforço."},
-		{"icone": player_icon, "texto": "As cores continuam existindo, sou eu que não consigo enxergar agora. E eu me recuso a afundar nesse silêncio!"}
+		{"icone": player_icon, "texto": "Cada passo parece carregar o dobro do peso... Não é só tristeza, é um vazio frio que tira a cor de tudo ao redor."},
+		{"icone": boss_icon, "texto": "Por que ainda insiste? Olha como você está cansado. Nada do que tentar vai mudar o quanto tudo parece sem sentido."},
+		{"icone": player_icon, "texto": "Eu sei que agora não consigo enxergar saída nem sentir vontade... Mas não preciso ter todas as forças hoje, só preciso continuar me movendo."}
 	]
 	
 	dialogos_vitoria = [
-		{"icone": player_icon, "texto": "O peso afrouxou um pouco. O mundo ainda não está colorido, mas finalmente sinto o chão sob os meus pés."},
-		{"icone": boss_icon, "texto": "Mesmo me vencendo hoje... você sabe que não é tão fácil se livrar de mim."},
-		{"icone": player_icon, "texto": "Eu sei que não é mágica. Mas hoje a paralisia não venceu. E isso já é uma vitória enorme."}
+		{"icone": player_icon, "texto": "Não foi como tirar um peso mágico das costas... O cansaço ainda está aqui, mas o silêncio não me engoliu."},
+		{"icone": boss_icon, "texto": "Um passo só não muda o tamanho do caminho. Amanhã o peso volta."},
+		{"icone": player_icon, "texto": "Talvez volte mesmo. Mas hoje eu provei pra mim que consigo atravessar o dia sem desistir de mim."}
 	]
 
 

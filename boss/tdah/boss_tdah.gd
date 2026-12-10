@@ -122,15 +122,15 @@ var _flash_tween: Tween
 
 func _setup_dialogues() -> void:
 	dialogos_inicio = [
-		{"icone": player_icon, "texto": "Tantas ideias e impulsos ao mesmo tempo... Preciso manter a calma e focar no que importa!"},
-		{"icone": boss_icon, "texto": "Olhe para lá! E para cá! Tantos estímulos... você nunca vai conseguir escolher um só!"},
-		{"icone": player_icon, "texto": "Não vou me perder no caos. Eu decido para onde vai a minha atenção!"}
+		{"icone": player_icon, "texto": "Parece que tem dez abas abertas na minha cabeça ao mesmo tempo... Começo a reagir a uma coisa e já perdi a anterior de vista."},
+		{"icone": boss_icon, "texto": "Olha ali! Não, espera, era pra cá! Todo mundo consegue seguir reto, menos você. Se tentar focar, vai travar ou esquecer de novo!"},
+		{"icone": player_icon, "texto": "Não é falta de esforço, é só barulho demais disputando espaço. Não preciso controlar tudo de uma vez, só escolher o próximo passo."}
 	]
 
 	dialogos_vitoria = [
-		{"icone": player_icon, "texto": "Consegui filtrar o ruído e focar no essencial."},
-		{"icone": boss_icon, "texto": "A mente ainda corre a mil por hora..."},
-		{"icone": player_icon, "texto": "E tá tudo bem ser acelerado, o segredo é direcionar essa energia sem me afogar nas distrações."}
+		{"icone": player_icon, "texto": "Foi caótico, bagunçado, e eu quase me perdi no meio... mas consegui chegar até o fim."},
+		{"icone": boss_icon, "texto": "Sua mente vai continuar correndo em várias direções ao mesmo tempo. Isso não tem botão de desligar."},
+		{"icone": player_icon, "texto": "E eu não preciso desligar quem eu sou. Só preciso parar de me culpar e aprender a guiar essa energia no meu próprio ritmo."}
 	]
 
 

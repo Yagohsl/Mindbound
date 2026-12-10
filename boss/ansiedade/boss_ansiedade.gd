@@ -15,18 +15,18 @@ enum State {
 # --- CONFIGURAÇÕES EXPORTADAS ---
 @export_group("Dificuldade Dinâmica (Cooldowns)")
 @export var max_attack_cooldown: float = 1.5
-@export var min_attack_cooldown: float = 0.3
+@export var min_attack_cooldown: float = 0.6
 
 @export_group("Ataque: Dash")
 @export var stop_distance: float = 160.0
 @export var dash_speed: float = 500.0
 @export var dash_max_distance: float = 500.0
 @export var max_dash_prep: float = 0.7
-@export var min_dash_prep: float = 0.1
+@export var min_dash_prep: float = 0.4
 
 @export_group("Ataque: Teleporte")
 @export var max_teleport_wait: float = 1.0
-@export var min_teleport_wait: float = 0.2
+@export var min_teleport_wait: float = 0.4
 @export var min_teleport_distance: float = 250.0
 @export var min_player_teleport_distance: float = 110.0
 
@@ -50,14 +50,14 @@ var contact_damage_cooldown: float = 0.0
 # --- MÉTODOS NATIVOS E VIRTUAIS ---
 func _setup_dialogues() -> void:
 	dialogos_inicio = [
-		{"icone": player_icon, "texto": "Eu consigo fazer isso... Só preciso manter o foco e respirar fundo."},
-		{"icone": boss_icon, "texto": "E se tudo der errado? Você não se preparou o suficiente. Desista!"},
-		{"icone": player_icon, "texto": "Não vou me render aos pensamentos intrusivos. Vamos resolver isso agora!"}
+		{"icone": player_icon, "texto": "Meu coração disparou antes mesmo do primeiro passo... Minhas mãos estão suando e parece que algo ruim vai acontecer a qualquer segundo."},
+		{"icone": boss_icon, "texto": "E se você travar no meio? E se nada do que fizer for suficiente? É melhor antecipar cada erro agora, porque se baixar a guarda, tudo desaba."},
+		{"icone": player_icon, "texto": "Minha cabeça está tentando me proteger inventando mil cenários... Mas pensar no pior não me deixa mais seguro. Preciso respirar e encarar só este momento."}
 	]
 	dialogos_vitoria = [
-		{"icone": player_icon, "texto": "Consegui silenciar a crise... O bombardeio de preocupações diminuiu."},
-		{"icone": boss_icon, "texto": "Você venceu desta vez... mas eu sempre posso voltar se você se sobrecarregar."},
-		{"icone": player_icon, "texto": "Eu sei. A ansiedade faz parte da vida, mas agora eu tenho ferramentas para não deixar você me paralisar."}
+		{"icone": player_icon, "texto": "O aperto no peito ainda está aqui, mas já consigo ouvir a minha própria respiração de novo..."},
+		{"icone": boss_icon, "texto": "O alarme nunca apaga de verdade. Basta uma dúvida ou um imprevisto, e eu volto a gritar mais alto."},
+		{"icone": player_icon, "texto": "Eu sei que o medo não some pra sempre. Mas agora consigo sentir o alarme tocar sem acreditar em tudo o que ele diz."}
 	]
 
 

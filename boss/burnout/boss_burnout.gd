@@ -113,15 +113,15 @@ var contact_damage_cooldown: float = 0.0
 
 func _setup_dialogues() -> void:
 	dialogos_inicio = [
-		{"icone": player_icon, "texto": "Minha mente está pesada... Uma névoa densa que não me deixa raciocinar. É a exaustão cobrando a conta."},
-		{"icone": boss_icon, "texto": "Trabalhe mais! Aguente a pressão! Você não tem o direito de parar até se esgotar por completo!"},
-		{"icone": player_icon, "texto": "Ignorar meus limites me trouxe a esse colapso. Preciso encontrar clareza e respirar antes de queimar de vez!"}
+		{"icone": player_icon, "texto": "Acordei já esgotado... Minha cabeça está numa névoa tão espessa que até as coisas simples parecem montanhas impossíveis."},
+		{"icone": boss_icon, "texto": "Se você parar agora, vai ficar pra trás. Descansar é coisa de quem não aguenta o ritmo. Entrega mais um pouco, nem que não sobre nada de você."},
+		{"icone": player_icon, "texto": "Cheguei nesse ponto tentando provar que nunca quebrava... Mas não sou uma máquina, e ignorar meu limite só me queimou por dentro."}
 	]
 
 	dialogos_vitoria = [
-		{"icone": player_icon, "texto": "A névoa mental começou a dissipar... Meu corpo finalmente pôde descansar."},
-		{"icone": boss_icon, "texto": "O fogo consumiu tudo... Restou apenas o cansaço e as cinzas..."},
-		{"icone": player_icon, "texto": "Recuperar-se do esgotamento é um processo, mas aprendi a respeitar meus próprios limites."}
+		{"icone": player_icon, "texto": "Pela primeira vez em muito tempo, parece que consigo parar e respirar sem aquela culpa dizendo que estou falhando."},
+		{"icone": boss_icon, "texto": "Se você diminuir o passo, o mundo vai continuar cobrando como antes..."},
+		{"icone": player_icon, "texto": "Que cobre. Leva tempo pra apagar as cinzas, mas prefiro respeitar meu limite agora do que continuar me destruindo pra dar conta de tudo."}
 	]
 
 func _process_contact_damage(delta: float) -> void:
